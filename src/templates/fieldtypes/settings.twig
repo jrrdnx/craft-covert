@@ -1,0 +1,40 @@
+{% import "_includes/forms" as forms %}
+
+{{ forms.lightswitchField({
+    label: "Show field value by default"|t('app'),
+    name: 'showValue',
+    on: field.showValue,
+    disabled: readOnly,
+}) }}
+
+{{ forms.selectField({
+    label: 'UI Mode'|t('app'),
+    instructions: 'How the field should be presented in the control panel.'|t('app'),
+    id: 'ui-mode',
+    name: 'uiMode',
+    options: [
+        {label: 'Normal'|t('app'), value: 'normal'},
+        {label: 'Enlarged'|t('app'), value: 'enlarged'},
+    ],
+    value: field.uiMode,
+    disabled: readOnly,
+}) }}
+
+{{ forms.textField({
+    label: "Placeholder Text"|t('app'),
+    instructions: "The text that will be shown if the field doesn’t have a value."|t('app'),
+    id: 'placeholder',
+    name: 'placeholder',
+    value: field.placeholder,
+    errors: field.getErrors('placeholder'),
+    disabled: readOnly,
+}) }}
+
+<fieldset>
+    {{ forms.lightswitchField({
+        label: "Use a monospaced font"|t('app'),
+        name: 'code',
+        on: field.code,
+        disabled: readOnly,
+    }) }}
+</fieldset>

@@ -1,0 +1,38 @@
+{% import "_includes/forms" as forms %}
+
+{% do view.registerAssetBundle("jrrdnx\\covert\\assetbundles\\CovertAssetBundle\\CovertAssetBundle") %}
+
+{%- set disabled = disabled ?? false %}
+
+{%- set class = [
+    'nicetext',
+    'text',
+    'fullwidth',
+    'password',
+    field.code ? 'code',
+    field.uiMode == 'enlarged' ? 'readable',
+]|filter %}
+
+{% set config = {
+    data: {
+        fieldtype: 'covert'
+    },
+    id: id ?? field.getInputId(),
+    type: field.showValue ? 'text' : 'password',
+    describedBy: field.describedBy,
+    name: name,
+    value: value,
+    class: class,
+    placeholder: placeholder,
+    required: field.required,
+    orientation: orientation ?? null,
+    disabled,
+} %}
+
+<div class="covertWrap">
+    {{ tag('input', config) }}
+    <button type="button" class="covert-toggle-btn" aria-label="Toggle visibility">
+        <span class="covert-icon-show">{{ svg('@jrrdnx/covert/icons/eye-regular-full.svg') }}</span>
+        <span class="covert-icon-hide">{{ svg('@jrrdnx/covert/icons/eye-slash-regular-full.svg') }}</span>
+    </button>
+</div>

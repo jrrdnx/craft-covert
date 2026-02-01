@@ -1,0 +1,59 @@
+{
+    "name": "jrrdnx/craft-covert",
+    "description": "Plain text field type for Craft that encrypts and encodes data when saved to the database.",
+    "type": "craft-plugin",
+    "version": "1.0.0",
+    "keywords": [
+        "cms",
+        "craftcms",
+        "encrypt",
+        "encode"
+    ],
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Jarrod D Nix",
+            "homepage": "https://jarrodnix.dev/"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/jrrdnx/craft-covert/issues",
+        "docs": "https://jarrodnix.dev/plugins/covert/v1"
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true,
+    "require": {
+        "php": "^8.0.2",
+        "craftcms/cms": "^4.0.0 || ^5.0.0"
+    },
+    "require-dev": {
+        "craftcms/ecs": "dev-main",
+        "craftcms/phpstan": "dev-main",
+        "craftcms/rector": "dev-main"
+    },
+    "autoload": {
+        "psr-4": {
+            "jrrdnx\\covert\\": "src/"
+        }
+    },
+    "scripts": {
+        "check-cs": "ecs check --ansi",
+        "fix-cs": "ecs check --ansi --fix",
+        "phpstan": "phpstan --memory-limit=1G"
+    },
+    "extra": {
+        "name": "Covert",
+        "handle": "covert",
+        "class": "jrrdnx\\covert\\Covert",
+        "documentationUrl": "https://jarrodnix.dev/plugins/covert/v1"
+    },
+    "config": {
+        "platform": {
+            "php": "8.0.2"
+        },
+        "allow-plugins": {
+            "craftcms/plugin-installer": true,
+            "yiisoft/yii2-composer": true
+        }
+    }
+}

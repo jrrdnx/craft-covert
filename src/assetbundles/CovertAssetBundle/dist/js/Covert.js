@@ -1,0 +1,1 @@
+(function(){function n(r){if(r.target instanceof HTMLElement){let e=r.target.closest(".covert-toggle-btn");if(e&&e.parentElement){let t=e.parentElement.querySelector("input");t&&t.getAttribute("type")=="password"?t.setAttribute("type","text"):t&&t.setAttribute("type","password")}}}document.addEventListener("click",n),document.addEventListener("touchend",n)})();

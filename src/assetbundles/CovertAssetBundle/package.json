@@ -1,0 +1,18 @@
+{
+    "name": "craft-covert",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "build": "vite build",
+        "prod": "vite build"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "packageManager": "pnpm@10.28.1",
+    "dependencies": {
+        "sass": "^1.97.3",
+        "vite": "^7.3.1"
+    }
+}

@@ -1,0 +1,25 @@
+.covertWrap {
+    position: relative;
+
+    .covert-toggle-btn {
+        position: absolute;
+        top: 50%;
+        right: 0.875rem;
+        width: 1.125rem;
+        height: 1.125rem;
+        transform: translateY(-50%);
+
+        svg {
+            pointer-events: none;
+        }
+    }
+
+    input {
+        padding-right: 2.75rem !important;
+
+        &[type='password'] ~ .covert-toggle-btn .covert-icon-hide,
+        &[type='text'] ~ .covert-toggle-btn .covert-icon-show {
+            display: none;
+        }
+    }
+}
