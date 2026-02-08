@@ -175,13 +175,31 @@ class Covert extends Field
 
     /**
      * @inheritdoc
+     * Craft v5
+     */
+    public function getPreviewHtml(mixed $value, ElementInterface $element): string
+    {
+        // Don't show preview for encrypted field
+        return '';
+    }
+
+    /**
+     * @inheritdoc
+     * Craft v4
+     */
+    public function getTableAttributeHtml(mixed $value, ElementInterface $element): string
+    {
+        // Don't show preview for encrypted field
+        return '';
+    }
+
+    /**
+     * @inheritdoc
+     * Craft v5.5+
      */
     public function previewPlaceholderHtml(mixed $value, ?ElementInterface $element): string
     {
-        if (!$value) {
-            $value = 'Lorem ipsum dolor sit amet, consectetur adipiscing elit.';
-        }
-
-        return $this->getPreviewHtml($value, $element ?? new Entry());
+        // Don't show preview for encrypted field
+        return '';
     }
 }
