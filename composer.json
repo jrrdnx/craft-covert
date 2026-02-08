@@ -2,7 +2,7 @@
     "name": "jrrdnx/craft-covert",
     "description": "Plain text field type for Craft that encrypts and encodes data when saved to the database.",
     "type": "craft-plugin",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "keywords": [
         "cms",
         "craftcms",
