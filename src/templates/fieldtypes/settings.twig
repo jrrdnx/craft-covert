@@ -22,11 +22,11 @@
 
 {{ forms.textField({
     label: "Placeholder Text"|t('app'),
-    instructions: "The text that will be shown if the field doesn’t have a value."|t('app'),
+    instructions: "The text that will be shown if the field doesn't have a value."|t('app'),
     id: 'placeholder',
     name: 'placeholder',
     value: field.placeholder,
-    errors: field.getErrors('placeholder'),
+    errors: field.errors.get('placeholder'),
     disabled: readOnly,
 }) }}
 

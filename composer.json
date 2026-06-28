@@ -2,7 +2,7 @@
     "name": "jrrdnx/craft-covert",
     "description": "Plain text field type for Craft that encrypts and encodes data when saved to the database.",
     "type": "craft-plugin",
-    "version": "1.0.1",
+    "version": "2.0.0-alpha.1",
     "keywords": [
         "cms",
         "craftcms",
@@ -18,13 +18,13 @@
     ],
     "support": {
         "issues": "https://github.com/jrrdnx/craft-covert/issues",
-        "docs": "https://jarrodnix.dev/plugins/covert/v1"
+        "docs": "https://jarrodnix.dev/plugins/covert/v2"
     },
     "minimum-stability": "dev",
     "prefer-stable": true,
     "require": {
-        "php": "^8.0.2",
-        "craftcms/cms": "^4.0.0 || ^5.0.0"
+        "php": "^8.5",
+        "craftcms/cms": "^6.0.0-alpha.1"
     },
     "require-dev": {
         "craftcms/ecs": "dev-main",
@@ -45,15 +45,14 @@
         "name": "Covert",
         "handle": "covert",
         "class": "jrrdnx\\covert\\Covert",
-        "documentationUrl": "https://jarrodnix.dev/plugins/covert/v1"
+        "documentationUrl": "https://jarrodnix.dev/plugins/covert/v2"
     },
     "config": {
         "platform": {
-            "php": "8.0.2"
+            "php": "8.5"
         },
         "allow-plugins": {
-            "craftcms/plugin-installer": true,
-            "yiisoft/yii2-composer": true
+            "craftcms/plugin-installer": true
         }
     }
 }

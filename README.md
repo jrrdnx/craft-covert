@@ -6,7 +6,7 @@ Plain text field type for Craft that encrypts and encodes data when saved to the
 
 ## Requirements
 
-This plugin requires Craft CMS ^4.0.0 or ^5.0.0 and PHP ^8.0.2
+This plugin requires Craft CMS ^6.0.0-alpha.1 and PHP ^8.5
 
 ## Installation
 
@@ -33,7 +33,7 @@ php craft plugin/enable covert
 
 ## Full documentation
 
-Full documentation can be viewed at [https://jarrodnix.dev/plugins/covert/v1](https://jarrodnix.dev/plugins/covert/v1)
+Full documentation can be viewed at [https://jarrodnix.dev/plugins/covert/v2](https://jarrodnix.dev/plugins/covert/v1)
 
 ## Covert Roadmap
 
